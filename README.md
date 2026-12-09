@@ -103,4 +103,7 @@ C.A.M.E. separates **routing**, **state memory**, **specialized execution**, and
 ## Contact
 
 Built by **Swapnil Salunke**.
-For architecture walkthroughs or private demo access, reach out via GitHub or LinkedIn.
+For architecture walkthroughs, technical discussions, or private demo access:
+
+* **LinkedIn:** [linkedin.com/in/swapnil-salunke-63729b1b8](https://www.linkedin.com/in/swapnil-salunke-63729b1b8)
+* **GitHub:** [github.com/SwapnilSalunke2002](https://github.com/SwapnilSalunke2002)
