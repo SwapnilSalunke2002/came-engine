@@ -4,8 +4,11 @@
 
 C.A.M.E. is an autonomous multi-domain runtime built around a centralized **Metacognitive Router**, a shared **Cognitive Blackboard**, and a swarm of specialized **Intent Nodes**. Rather than relying on monolithic chat loops or pre-wired agent graphs, C.A.M.E. evaluates the objective, dynamically selects the right agents and models for each step, and treats every task across software automation, data analysis, or research as a verifiable computational pipeline.
 
-<!-- Drag and drop your demo .mp4 directly into the GitHub README editor to embed a native video player -->
+## Live Demo
 
+[![Watch the C.A.M.E. Engine Demo](assets/demo-preview.png)](https://drive.google.com/file/d/14u0O2mUtPlTWp9yvwRwcD5SmVFL0AInL/view?usp=sharing)
+
+> **Click the preview image above to watch the full walkthrough on Google Drive** (Metacognitive Routing, Air-Gapped Docker Verification, Semantic Self-Healing, and `.cameauto` Packaging).
 ---
 
 ## Why Standard Agent Frameworks Fall Short
